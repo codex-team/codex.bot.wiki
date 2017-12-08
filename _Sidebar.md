@@ -1,0 +1,1 @@
+# [Read a guide](https://github.com/codex-team/codex.bot/wiki/Developer's-Guide)
